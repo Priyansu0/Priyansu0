@@ -12,13 +12,21 @@
 class Priyansu:
     studying  = "B.E. Computer Software Engineering, Nanjing University of Aeronautics and Astronautics (2023–2027)"
     based_in  = "Dallas–Fort Worth, Texas"
-    focus     = ["machine learning", "data quality", "AI-powered applications"]
+    focus     = ["machine learning", "radar signal processing", "data quality", "AI-powered applications"]
     languages = {"daily": ["Python", "C++"], "web": ["TypeScript", "JavaScript"]}
     building  = "DataSentry: data quality checks for machine learning"
-    practice  = "algorithms and data structures on LeetCode, mostly in C++"
+    currently = "an AI-integrated, interference-resilient FMCW radar system"
 ```
 
 I like problems where the hard part is making something **trustworthy**: a model is only as good as its data, a tool is only useful if people understand what it tells them, and an app is only private if the data truly never leaves the user's device. Most of what I build sits at that intersection of machine learning and careful engineering.
+
+## Currently working on
+
+**AI-integrated interference-resilient radar.** FMCW radars, like the ones in cars, are increasingly disturbed by other radars nearby: their chirps leak into each other's signals, raise the noise floor and can hide or invent targets. I'm working on a radar system that stays reliable under that interference. The work includes:
+
+- capturing and analysing real FMCW radar data under controlled interference;
+- modelling the radar and the interference in simulation to compare with the measurements;
+- using machine learning to detect and suppress interference in the signal, so targets stay visible.
 
 ## Featured: DataSentry
 

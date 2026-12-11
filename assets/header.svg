@@ -39,7 +39,7 @@
   <text class="prompt" x="41" y="168">~$</text>
   <text class="role r1" x="72" y="168">building tools that make ML data trustworthy</text>
   <text class="role r2" x="72" y="168">turning research ideas into working prototypes</text>
-  <text class="role r3" x="72" y="168">solving algorithms in C++, one problem at a time</text>
+  <text class="role r3" x="72" y="168">making FMCW radar resilient to interference with AI</text>
 
   <!-- A small network: 3 inputs, 4 hidden, 2 outputs, with signals moving through it. -->
   <g transform="translate(600 40)">

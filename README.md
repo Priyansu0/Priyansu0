@@ -61,7 +61,7 @@ Python · pandas · Pydantic · Pyodide · JavaScript · GitHub Actions
 | Project | What it does | Stack |
 |---|---|---|
 | [**worldecon**](https://github.com/Priyansu0/worldecon) | An interactive global economy simulator with a live world map, virtual countries, economic events, policy controls, currency trading and an AI-driven investment dashboard | Python · TypeScript |
-| [**paper2prototype-ai**](https://github.com/Priyansu0/paper2prototype-ai) | A research assistant that turns computer-vision papers into structured experiment plans and PyTorch starter code, using NVIDIA Nemotron on Nebius Token Factory | Python · PyTorch · LLMs |
+| [**paper2prototype-ai**](https://github.com/Priyansu0/paper2prototype-ai) | *In development:* a research assistant that turns computer-vision papers into structured experiment plans and PyTorch starter code, using NVIDIA Nemotron on Nebius Token Factory | Python · PyTorch · LLMs |
 | [**Code_Yeti**](https://github.com/Priyansu0/Code_Yeti) | An AI coding assistant that helps learners understand, search, run, summarise and debug code | Python |
 | [**NeuBit**](https://github.com/Priyansu0/NeuBit) | Turns a natural-language description of a mood into a Spotify playlist | Python · JavaScript · Docker |
 | [**AirLine-Reservation-System**](https://github.com/Priyansu0/AirLine-Reservation-System) | A ticket booking and reservation system | C++ |
